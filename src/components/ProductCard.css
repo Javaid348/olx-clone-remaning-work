@@ -1,0 +1,52 @@
+/* src/components/ProductCard.css */
+.product-card {
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  overflow: hidden; /* Ensures image corners are rounded */
+  transition: transform 0.2s ease-in-out;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-card img {
+  width: 100%;
+  height: 180px; /* Fixed height for images */
+  object-fit: cover; /* Cover the area, crop if necessary */
+  border-bottom: 1px solid #eee;
+}
+
+.product-card-details {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1; /* Allow details section to grow */
+}
+
+.product-card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+  color: #002f34;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.product-card-price {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #002f34;
+  margin-bottom: 0.5rem;
+}
+
+.product-card-location {
+  font-size: 0.85rem;
+  color: #777;
+  margin-top: auto; /* Pushes location to the bottom */
+}
+
+/* Responsive adjustments can be handled by the ProductList grid */

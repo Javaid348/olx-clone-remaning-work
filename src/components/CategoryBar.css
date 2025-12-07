@@ -1,0 +1,44 @@
+/* src/components/CategoryBar.css */
+.category-bar {
+  background-color: #f7f8f8;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+.category-list {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  list-style: none;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+  flex-wrap: wrap; /* Allow items to wrap on smaller screens */
+}
+
+.category-list li {
+  font-size: 0.9rem;
+  color: #555;
+  cursor: pointer;
+  padding: 0.25rem 0;
+  transition: color 0.3s ease;
+}
+
+.category-list li:hover {
+  color: #002f34; /* OLX primary color */
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .category-list {
+    justify-content: flex-start;
+    overflow-x: auto; /* Enable horizontal scrolling */
+    flex-wrap: nowrap; /* Prevent wrapping for horizontal scroll */
+    padding-bottom: 5px; /* Space for scrollbar */
+  }
+
+  .category-list li {
+    flex-shrink: 0; /* Prevent items from shrinking */
+    padding: 0.25rem 0.75rem; /* Add some horizontal padding */
+  }
+}
